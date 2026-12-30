@@ -1,0 +1,14 @@
+[
+  {"id":1,"topic":"geography","difficulty":1,"question":"What is the capital of Portugal?","answer":"Lisbon","wrong":["Porto","Faro","Braga"]},
+  {"id":2,"topic":"geography","difficulty":2,"question":"Which river runs through Budapest?","answer":"Danube","wrong":["Rhine","Elbe","Vistula"]},
+  {"id":3,"topic":"geography","difficulty":3,"question":"Which country has the most time zones, counting overseas territories?","answer":"France","wrong":["Russia","China","Canada"]},
+  {"id":4,"topic":"science","difficulty":1,"question":"What gas do plants take in from the air?","answer":"Carbon dioxide","wrong":["Oxygen","Nitrogen","Helium"]},
+  {"id":5,"topic":"science","difficulty":2,"question":"What is the chemical symbol for potassium?","answer":"K","wrong":["P","Po","Pt"]},
+  {"id":6,"topic":"science","difficulty":3,"question":"Which planet has the shortest day?","answer":"Jupiter","wrong":["Mercury","Mars","Neptune"]},
+  {"id":7,"topic":"food","difficulty":1,"question":"Which nut is in marzipan?","answer":"Almond","wrong":["Hazelnut","Walnut","Cashew"]},
+  {"id":8,"topic":"food","difficulty":2,"question":"What is the main ingredient of hummus?","answer":"Chickpeas","wrong":["Lentils","Broad beans","Peas"]},
+  {"id":9,"topic":"food","difficulty":2,"question":"Which spice gives piccalilli its yellow colour?","answer":"Turmeric","wrong":["Saffron","Cumin","Paprika"]},
+  {"id":10,"topic":"general","difficulty":1,"question":"How many sides does a hexagon have?","answer":"Six","wrong":["Five","Seven","Eight"]},
+  {"id":11,"topic":"general","difficulty":2,"question":"How many keys does a standard piano have?","answer":"88","wrong":["76","92","64"]},
+  {"id":12,"topic":"general","difficulty":3,"question":"What is a group of owls called?","answer":"A parliament","wrong":["A murder","A charm","A gaggle"]}
+]
