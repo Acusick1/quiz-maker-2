@@ -16,7 +16,8 @@ come first on the sheet. Add `--answers` for the quizmaster's copy.
 
 The choices for each question are shuffled. `--shuffle 7` picks a different
 order; the same number always gives the same order, so print the question sheet
-and the quizmaster's copy with the same number. Without it, the number is 1.
+and the quizmaster's copy with the same number (and the same other options).
+Without it, the number is 1.
 
 ## Tests
 

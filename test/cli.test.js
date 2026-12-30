@@ -16,7 +16,9 @@ test('--shuffle gives the same sheet every time, and defaults to 1', () => {
 });
 
 test('--shuffle must be a whole number', () => {
-  const result = cli('--shuffle', 'abc');
-  assert.equal(result.status, 1);
-  assert.match(result.stderr, /Shuffle must be a whole number/);
+  for (const value of ['abc', '', '0x10', '1.5']) {
+    const result = cli('--shuffle', value);
+    assert.equal(result.status, 1, value);
+    assert.match(result.stderr, /Shuffle must be a whole number/);
+  }
 });
