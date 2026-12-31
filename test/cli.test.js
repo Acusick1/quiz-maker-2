@@ -22,3 +22,12 @@ test('--shuffle must be a whole number', () => {
     assert.match(result.stderr, /Shuffle must be a whole number/);
   }
 });
+
+test('--title prints a heading above the quiz and on the answer sheet', () => {
+  for (const extra of [[], ['--answers'], ['--rounds', '2'], ['--sheet']]) {
+    const plain = cli('--count', '4', ...extra);
+    const titled = cli('--count', '4', ...extra, '--title', 'Friday Quiz');
+    assert.equal(titled.status, 0, titled.stderr);
+    assert.equal(titled.stdout, `Friday Quiz\n\n${plain.stdout}`, extra.join(' '));
+  }
+});
