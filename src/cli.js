@@ -37,18 +37,19 @@ function run() {
     shuffle: /^\d+$/.test(values.shuffle) ? Number(values.shuffle) : NaN,
   });
   const rounds = intoRounds(quiz, Number(values.rounds));
-  return withTitle(values.title, sheetFor(quiz, rounds));
+  return withHeading(values.title, renderOutput(quiz, rounds, values));
 }
 
-function sheetFor(quiz, rounds) {
-  if (values.sheet) return answerSheet(rounds);
-  if (rounds.length === 1) return renderQuiz(quiz, values);
-  return rounds.map((r) => `${r.title}\n\n${renderQuiz(r.questions, values)}`).join('\n\n');
+/** The answer sheet, or the quiz itself (split into rounds when there are several). */
+function renderOutput(quiz, rounds, options) {
+  if (options.sheet) return answerSheet(rounds);
+  if (rounds.length === 1) return renderQuiz(quiz, options);
+  return rounds.map((r) => `${r.title}\n\n${renderQuiz(r.questions, options)}`).join('\n\n');
 }
 
-/** Puts the quiz's title, when it has one, above the sheet. */
-function withTitle(title, sheet) {
-  return title ? `${title}\n\n${sheet}` : sheet;
+/** Puts the quiz's heading, when it has one, above the output. */
+function withHeading(heading, output) {
+  return heading ? `${heading}\n\n${output}` : output;
 }
 
 try {
